@@ -71,7 +71,7 @@ git clone https://github.com/meduardagps-spec/sistema-controle-academico-csharp
 Acesse a pasta do projeto:
 
 ```bash
-cd SistemaControleAcademicoTp5
+cd sistema-controle-academico-csharp
 ```
 
 Restaure as dependências:
